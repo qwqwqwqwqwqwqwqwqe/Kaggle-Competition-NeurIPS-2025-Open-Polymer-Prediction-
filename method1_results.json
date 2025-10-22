@@ -1,0 +1,64 @@
+{
+  "Tg": {
+    "val_mae": Infinity,
+    "val_rmse": Infinity,
+    "val_r2": 0.0,
+    "val_wmae": Infinity,
+    "test_mae": Infinity,
+    "test_rmse": Infinity,
+    "test_r2": 0.0,
+    "test_wmae": Infinity,
+    "val_predictions": [],
+    "test_predictions": []
+  },
+  "FFV": {
+    "val_mae": Infinity,
+    "val_rmse": Infinity,
+    "val_r2": 0.0,
+    "val_wmae": Infinity,
+    "test_mae": Infinity,
+    "test_rmse": Infinity,
+    "test_r2": 0.0,
+    "test_wmae": Infinity,
+    "val_predictions": [],
+    "test_predictions": []
+  },
+  "Tc": {
+    "val_mae": Infinity,
+    "val_rmse": Infinity,
+    "val_r2": 0.0,
+    "val_wmae": Infinity,
+    "test_mae": Infinity,
+    "test_rmse": Infinity,
+    "test_r2": 0.0,
+    "test_wmae": Infinity,
+    "val_predictions": [],
+    "test_predictions": []
+  },
+  "Density": {
+    "val_mae": Infinity,
+    "val_rmse": Infinity,
+    "val_r2": 0.0,
+    "val_wmae": Infinity,
+    "test_mae": Infinity,
+    "test_rmse": Infinity,
+    "test_r2": 0.0,
+    "test_wmae": Infinity,
+    "val_predictions": [],
+    "test_predictions": []
+  },
+  "Rg": {
+    "val_mae": Infinity,
+    "val_rmse": Infinity,
+    "val_r2": 0.0,
+    "val_wmae": Infinity,
+    "test_mae": Infinity,
+    "test_rmse": Infinity,
+    "test_r2": 0.0,
+    "test_wmae": Infinity,
+    "val_predictions": [],
+    "test_predictions": []
+  },
+  "overall_val_wmae": 0.0,
+  "overall_test_wmae": 0.0
+}
